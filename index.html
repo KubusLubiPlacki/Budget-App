@@ -1,0 +1,52 @@
+<!--
+repair section with total budget,expenses and balance,change color to icons(css)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="container">
+            <div class="budget-container">
+                <h3>Budget</h3>
+                <input type="number" id="budget" placeholder="Enter Total Amount">
+                <button id="set">Set Budget</button>
+            </div>
+            <div class="expenses-container">
+                <h3>Expenses</h3>
+                <input type="text" id="productName" placeholder="Enter Tittle of Product">
+                <input type="number" id="productCost" placeholder="Enter Cost of Product">
+                <button id="check">Check Amount</button>
+            </div>
+        </div>
+        <div class="information">
+            <div class="element">
+                <h4>Total Budget</h4>
+                <p id="bud"></p>
+            </div>
+            <div class="element">
+                <h4>Expenses</h4>
+                <p id="exp"></p>
+            </div>
+            <div class="element">
+                <h4>Balance</h4>
+                <p id="bal"></p>
+            </div>
+        </div>
+        <div class="expense-list">
+            <h2>Expense List</h2>
+            <hr>
+            <div class="result">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
